@@ -1,5 +1,5 @@
 context:
-  version: "0.13.0"
+  version: "0.13.1"
 
 package:
   name: just-lsp
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/terror/just-lsp/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 649b2bcdc5663c2adbcd6cb8facd2244adeb7ace14cb7b2e6bc59e33b4f4487e
+  sha256: 8666a14a2b382c64e4fac9fe1d7cf4338fc456b2ce28194efea423f454572e2a
 
 build:
   number: 0
